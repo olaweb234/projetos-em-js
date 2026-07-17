@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+
+    <title>Document</title>
+</head>
+<body>
+    <div class="card">
+        <h2>➕ Adicionar Transação</h2>
+        <form id="formulario">
+            <label>Valor</label>
+            <input type="number" id="valor" placeholder="0,00" min="0" step="0.01" />
+
+            <label>Descrição</label>
+            <input type="text" id="descricao" placeholder="Onde foi gasto?" />
+
+            <label>Tipo</label>
+            <select id="tipo">
+                <option value="receita">💰 Receita</option>
+                <option value="despesa">💸 Despesa</option>
+            </select>
+
+            <label>Data</label>
+            <input type="date" id="data" />
+
+            <button type="submit" id="adicionar">Adicionar</button>
+        </form>
+    </div>
+
+
+    <div class="card">
+        <h2>🔍 Filtros</h2>
+        <div class="filtros-grid">
+            <button type="button" id="receita" class="btn-receita">💰 Receitas</button>
+            <button type="button" id="despesa" class="btn-despesa">💸 Despesas</button>
+            <button type="button" id="mostrar_tudo" class="btn-tudo">📋 Todos</button>
+            <button type="button" id="maiorvalor" class="btn-maior">📈 Maior</button>
+            <button type="button" id="menorvalor" class="btn-menor">📉 Menor</button>
+            <button type="button" id="datafiltro" class="btn-data">📅 Data</button>
+            <button type="button" id="alfabetica" class="btn-alfa">🔤 A-Z</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>✏️ Editar</h2>
+        <div class="edit-area">
+            <label for="editarcampor">Buscar</label>
+            <input type="text" id="editarcampor" placeholder="Digite o nome para editar..." />
+            <button type="button" id="editar">✏️ Editar</button>
+        </div>
+        <div class="card">
+    <h2>🔍 Buscar</h2>
+    <div class="busca-area">
+        <label for="buscar">Descrição</label>
+        <input type="text" id="buscar" class="input-busca" placeholder="Digite para buscar..." />
+        <button type="button" id="btn-buscar">🔍 Buscar</button>
+</div>
+</div>
+    </div>
+
+   
+    <div class="card">
+        <h2>📋 Transações</h2>
+        <ul id="listahtml">
+          
+        </ul>
+    </div>
+
+ 
+    <div class="card">
+        <h2>📊 Painel de Estatísticas</h2>
+        <div id="Conteudoestatisticas">
+            <div class="stat-item">
+                <div class="label">Total</div>
+                <div class="value" id="total-geral">R$ 0,00</div>
+            </div>
+            <div class="stat-item">
+                <div class="label">Receitas</div>
+                <div class="value verde" id="total-receitas">R$ 0,00</div>
+            </div>
+            <div class="stat-item">
+                <div class="label">Despesas</div>
+                <div class="value vermelho" id="total-despesas">R$ 0,00</div>
+            </div>
+            <div class="stat-item">
+                <div class="label">Saldo</div>
+                <div class="value" id="saldo-final">R$ 0,00</div>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="card">
+        <h2>⚠️ Alertas</h2>
+        <p id="contedolista">📌 Nenhum alerta no momento.</p>
+        <p id="alertas"></p>
+    </div>
+
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,311 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Segoe UI', sans-serif;
+    color: #e0e0e0;
+    padding: 40px 20px;
+    min-height: 100vh;
+}
+.card{
+    background:#16213e ;
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 20px;
+    border: 1px solid rgba(255, 255, 255,0.1);
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+h2{
+    color: #fff;
+    font-size: 1.3rem;
+    margin-bottom:16px;
+    border-bottom: 2px solid rgba(255,255,255, 0.1);
+    padding-bottom: 10px;
+}
+
+#formulario input, #formulario select{
+    width: 100%;
+    padding: 12px 16px;
+    border: 2px solid rgba(255, 255,255,0.1);
+    border-radius: 10px;
+    background:rgba(255, 255, 255,0.05);
+    color: #fff;
+    font-size: 1rem;
+    outline: none;
+}
+
+#formulario input:focus,
+#formulario select:focus{
+    border-color: #6c5ce7;
+    background: rgba(255, 255, 255,0.08);
+}
+
+#formulario label{
+    display: block;
+    color: #a0a0c0;
+    font-size: 0.85rem;
+    margin-bottom: 6px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+#formulario{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+
+}
+#formulario button[type='submit']{
+    grid-column: span 2;
+}
+
+#formulario button[type='submit']{
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg,#6c5ce7,#a29bfe);
+    color: #fff;
+    font-size: 1.1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+#formulario button[type='submit']:hover{
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(108, 92, 231, 0.4);
+}
+ .filtros-grid{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+ }
+ .filtros-grid  button{
+    padding: 10px 20px;
+    border: 2px solid rgba(255, 255, 255,0.1);
+    border-radius: 25px;
+    background: rgba(255, 255, 255,0.05);
+    color: #c0c0d0;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+ }
+
+ .filtros-grid button:hover{
+    background: rgba(255,255,255,0.1);
+    transform: translateY(-2px);
+ }
+.btn-receita{
+    border-color: #00b894 !important;
+    color: #00b894!important;
+
+}
+.btn-receita:hover{
+    background: rgba(0,184,148,0.15)!important;
+}
+
+.btn-despesa{
+    border-color: #ff7675 !important;
+    color: #ff7675  !important;
+}
+.btn-despesa:hover{
+    background: rgba(255,118,117,0.15)!important;
+}
+.edit-area{
+    display: flex;
+    gap: 12px;
+    align-items: flex-end;
+}
+.edit-area label{
+    display: block;
+    color: #a0a0c0;
+    font-size: 0.85rem;
+    margin-bottom: 6px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+.edit-area input{
+    flex: 1;
+    width: 100%;
+    padding: 12px 16px;
+    border: 2px solid rgba(255, 255,255,0.1);
+    border-radius: 10px;
+    background:rgba(255, 255, 255,0.05);
+    color: #fff;
+    font-size: 1rem;
+    outline: none;
+}
+.edit-area button{
+    padding: 12px 24px;
+    border: none;
+    border-radius: 10px;
+    background: #fdcb6e;
+    color: #1a1a2e;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.busca-area {
+    display: flex;
+    gap: 12px;
+    align-items: flex-end;
+}
+
+.busca-area label {
+    display: block;
+    color: #a0a0c0;
+    font-size: 0.85rem;
+    margin-bottom: 6px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.busca-area input {
+    flex: 1;
+    padding: 12x 16px;
+    border: 2px solid rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.05);
+    color: #fff;
+    font-size: 1rem;
+    outline: none;
+}
+
+.busca-area input:focus {
+    border-color: #00b894;
+    box-shadow: 0 0 0 4px rgba(0, 184, 148, 0.15);
+}
+
+.busca-area button {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #00b894, #00cec9);
+    color: #1a1a2e;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.busca-area button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(0, 206, 201, 0.3);
+}
+#listahtml{
+    list-style: none;
+    padding: 0;
+}
+#listahtml li{
+    background: rgba(255, 255, 255,0.05);
+    border-radius: 12px;
+    padding: 16px 20px;
+    margin-bottom: 10px;
+    border-left:4px solid #6c5ce7;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#listahtml li:hover{
+    background: rgba(255, 255, 255,0.08);
+    transform: translateX(5px);
+}
+#listahtml li.receita {
+    border-left-color: #00b894;
+}
+
+#listahtml li.despesa {
+    border-left-color: #ff7675;
+}
+
+#listahtml li .descricao {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #fff;
+}
+
+
+#listahtml li .meta {
+    font-size: 0.85rem;
+    color: #888;
+}
+
+
+#listahtml li .valor {
+    font-size: 1.3rem;
+    font-weight: 700;
+}
+
+#Conteudoestatisticas{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(150px,1fr));
+    gap: 16px;
+}
+.stat-item{
+    background: rgba(255, 255, 255,0.05);
+    border-radius: 16px;
+    padding: 20px;
+    text-align: center;
+}
+.stat-item .label{
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    color: #888;
+
+}
+.stat-item .value{
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #fff;
+    margin-top: 8px;
+}
+
+.stat-item .value.verde{
+    color: #00b894;
+}
+.stat-item .value.vermelho{
+    color: #ff7675;
+}
+.stat-item .value.roxo{
+    color: #a29bfe;
+}
+@media(max-width:768px){
+    #formulario{
+        grid-template-columns: 1fr;
+    }
+    #formulario button[type='submit']{
+        grid-column: span 1;
+    }
+    .edit-area{
+        flex-direction: column;
+        align-items: stretch;
+    }
+    #Conteudoestatisticas{
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media(max-width:480px){
+    body{
+        padding: 20px 15px;
+    }
+    .card{
+        padding: 20px;
+    }
+    #Conteudoestatisticas{
+        grid-template-columns: 1fr;
+    }
+    
+}
+p{
+    color: #fff;
+    font-size: 1.3rem;
+    margin-bottom:16px;
+    border-bottom: 2px solid rgba(255,255,255, 0.1);
+    padding-bottom: 10px;
+}
